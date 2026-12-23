@@ -4,8 +4,7 @@ I'm an Informatics graduate from Institut Teknologi Sepuluh Nopember (ITS) Surab
 
 A quick look at what I'm up to:
 
-- 📸 Building custom photobooth software for a client
-- 🐹 Picking up Golang to level up my backend skills
+- 📸 Building a fashion webstore for my client
 - 💼 Actively looking for software engineering roles and internships
 - 📫 Always open for a chat at [josephmarcellgultom@gmail.com](mailto:josephmarcellgultom@gmail.com)
 
